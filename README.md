@@ -85,17 +85,32 @@ Everything profiled for NeoMundi is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [NeoMundi Measurement MCP](https://apis.io/servers/neomundi-io/neomundi-measurement-mcp/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [NeoMundi Agentic Access](https://apis.io/agentic-access/neomundi-io/neomundi-io-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
+- [AuditVerificationVerdict](https://apis.io/schemas/neomundi-io/neomundi-io-audit-verification-verdict/)
+- [EvidenceContract](https://apis.io/schemas/neomundi-io/neomundi-io-evidence-contract/)
+- [HealthReport](https://apis.io/schemas/neomundi-io/neomundi-io-health-report/)
+- [JsonWebKeySet](https://apis.io/schemas/neomundi-io/neomundi-io-json-web-key-set/)
+- [MeasurementRequest](https://apis.io/schemas/neomundi-io/neomundi-io-measurement-request/)
+- [MeasurementResponse](https://apis.io/schemas/neomundi-io/neomundi-io-measurement-response/)
 - [NeoMundi Runtime Governance Contract](https://apis.io/schemas/neomundi-io/neomundi-io-rgc-contract/)
+- [StreamEvent](https://apis.io/schemas/neomundi-io/neomundi-io-stream-event/)
+- [StreamRequest](https://apis.io/schemas/neomundi-io/neomundi-io-stream-request/)
+- [VerificationVerdict](https://apis.io/schemas/neomundi-io/neomundi-io-verification-verdict/)
 
 #### JSON-LD (1)
 
@@ -135,42 +150,42 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.9** — strong · rubric 0.43.0 · scored 2026-12-28
+**Kin Score 26.3** — emerging · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.3 |
-| Contract quality | 71.4 |
-| Contract governance | 79.1 |
-| Operational transparency | 28.6 |
-| Developer ergonomics | 45.8 |
+| Discoverability | 61.7 |
+| Contract quality | 16.3 |
+| Contract governance | 0.0 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 39.5 |
 | Access clarity | 27.7 |
 
-**Agent readiness 52.5** — agent-ready (gated down from agent-native)
+**Agent readiness 10.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
-| Agentic Access | unknown |
+| Spec Presence | — |
+| Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
-| OpenAPI Examples | verified |
-| Rate Limit Signal | verified |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | documented (partial credit) |
-| Well Known Catalog | yes |
+| Agent Skills | — |
+| Well Known Catalog | — |
 | Consent Identity | signal |
-| Agent Card | conformant |
+| Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
@@ -182,10 +197,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Usage API | na |
 | MCP Registry Listing | na |
 | Model Metadata | na |
-| Per Operation Cost Declared | full |
+| Per Operation Cost Declared | na |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 23.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/neomundi-io/](https://apis.io/providers/neomundi-io/).
 
