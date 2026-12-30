@@ -150,42 +150,42 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 26.3** — emerging · rubric 0.43.0 · scored 2026-12-26
+**Kin Score 55.9** — strong · rubric 0.44.1 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
-| Discoverability | 61.7 |
-| Contract quality | 16.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 19.0 |
-| Developer ergonomics | 39.5 |
+| Discoverability | 81.7 |
+| Contract quality | 74.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 45.8 |
 | Access clarity | 27.7 |
 
-**Agent readiness 10.6** — agent-aware
+**Agent readiness 52.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | documented (partial credit) |
-| Rate Limit Signal | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | — |
-| Well Known Catalog | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
 | Consent Identity | signal |
-| Agent Card | — |
+| Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
@@ -197,10 +197,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Usage API | na |
 | MCP Registry Listing | na |
 | Model Metadata | na |
-| Per Operation Cost Declared | na |
+| Per Operation Cost Declared | full |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 15.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 23.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/neomundi-io/](https://apis.io/providers/neomundi-io/).
 
